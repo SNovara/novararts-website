@@ -2,6 +2,14 @@
 
 const articulos = [
   {
+    titulo: "Distanciémonos del celular",
+    descripcion: "Antes revolucionario, hoy perjudicial.",
+    fecha: "2026-11-26",
+    url: "articles/distanciemonos-del-celular.html",
+    tag: "Reflexión",
+    thumb: "images/thumbnail-images/No-Cellphone.png",
+  },
+  {
     titulo: "The Mummy Demastered: una joya ignorada",
     descripcion: "Un metroidvania tan excelente como desconocido.",
     fecha: "2026-11-18",
