@@ -2,6 +2,14 @@
 
 const articulos = [
   {
+    titulo: "Mis anuncios favoritos de TGA 2026",
+    descripcion: "Lo que más me gusto del evento de anoche.",
+    fecha: "2026-12-11",
+    url: "articles/mis-anuncios-favoritos-de-tga-2026.html",
+    tag: "Opinión",
+    thumb: "images/thumbnail-images/The-Game-Awards-2026.jpg",
+  },
+  {
     titulo: "Distanciémonos del celular",
     descripcion: "Antes revolucionario, hoy perjudicial.",
     fecha: "2026-11-26",
