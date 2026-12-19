@@ -2,6 +2,14 @@
 
 const articulos = [
   {
+    titulo: "Mis compañías de videojuegos favoritas",
+    descripcion: "Un listado de las empresas con las que más me identifico.",
+    fecha: "2026-12-19",
+    url: "articles/mis-companias-favoritas.html",
+    tag: "Ranking",
+    thumb: "images/thumbnail-images/Games-Collection.png",
+  },
+  {
     titulo: "Mis anuncios favoritos de TGA 2026",
     descripcion: "Lo que más me gusto del evento de anoche.",
     fecha: "2026-12-11",
